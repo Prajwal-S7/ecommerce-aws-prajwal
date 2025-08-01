@@ -1,33 +1,3 @@
-{
-  "description": "This component is based on the [Radix UI Switch](https://www.radix-ui.com/primitives/docs/components/switch) primitive.",
-  "methods": [],
-  "displayName": "Switch",
-  "props": {
-    "size": {
-      "defaultValue": {
-        "value": "\"base\"",
-        "computed": false
-      },
-      "description": "The switch's size.",
-      "tsType": {
-        "name": "union",
-        "raw": "\"small\" \\| \"base\"",
-        "elements": [
-          {
-            "name": "literal",
-            "value": "\"small\""
-          },
-          {
-            "name": "literal",
-            "value": "\"base\""
-          }
-        ]
-      },
-      "required": false
-    }
-  },
-  "composes": [
-    "Omit",
-    "VariantProps"
-  ]
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:215e97c2e6fc02b78c9b171d36633ca5c58e1935cfb5a7b0fd5d8ed31c8bb6e1
+size 732

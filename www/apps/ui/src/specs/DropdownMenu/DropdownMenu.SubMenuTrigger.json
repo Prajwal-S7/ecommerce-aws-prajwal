@@ -1,6 +1,3 @@
-{
-  "description": "This component is based on the [Radix UI Dropdown Menu SubTrigger](https://www.radix-ui.com/primitives/docs/components/dropdown-menu#subtrigger) primitive.",
-  "methods": [],
-  "displayName": "DropdownMenu.SubMenuTrigger",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:49b326ee95463f5601abc3bb985376024092c53b4ba85144ba974e190184c2ec
+size 258

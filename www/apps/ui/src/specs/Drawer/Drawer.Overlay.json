@@ -1,6 +1,3 @@
-{
-  "description": "This component is used to create the overlay for the drawer.\nIt accepts props from the [Radix UI Dialog Overlay](https://www.radix-ui.com/primitives/docs/components/dialog#overlay) component.",
-  "methods": [],
-  "displayName": "Drawer.Overlay",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:82eadf21a340ad518a2d86e0f485022033f7cb419b3f8d7674bfdfd46fa7f372
+size 282

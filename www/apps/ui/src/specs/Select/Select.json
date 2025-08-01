@@ -1,29 +1,3 @@
-{
-  "description": "This component is based on [Radix UI Select](https://www.radix-ui.com/primitives/docs/components/select).\nIt also accepts all props of the HTML `select` component.",
-  "methods": [],
-  "displayName": "Select",
-  "props": {
-    "size": {
-      "required": false,
-      "tsType": {
-        "name": "union",
-        "raw": "\"base\" | \"small\"",
-        "elements": [
-          {
-            "name": "literal",
-            "value": "\"base\""
-          },
-          {
-            "name": "literal",
-            "value": "\"small\""
-          }
-        ]
-      },
-      "description": "The select's size.",
-      "defaultValue": {
-        "value": "\"base\"",
-        "computed": false
-      }
-    }
-  }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:a107a64fce9e02a438aff7d6fa8d633cfbf00f695ae4f625fcfb44a639af1fdc
+size 723

@@ -1,11 +1,3 @@
-{
-  "$schema": "http://json.schemastore.org/tsconfig",
-  "extends": [
-    "../../../../packages/modules/payment/tsconfig.json"
-  ],
-  "include": ["../../../../packages/modules/payment/src"],
-  "exclude": [
-    "../../../../packages/modules/payment/dist", 
-    "../../../../packages/modules/payment/node_modules"
-  ]
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:1e98510bbd8038a558a1a96fb1c81d98bc2d56a815b58a3b0443d91717baa839
+size 317

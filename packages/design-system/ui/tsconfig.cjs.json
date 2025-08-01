@@ -1,21 +1,3 @@
-{
-  "extends": "./tsconfig.json",
-  "compilerOptions": {
-    "outDir": "./dist/cjs",
-    "module": "CommonJS"
-  },
-  "include": ["src"],
-  "exclude": [
-    "storybook-static",
-    "node_modules",
-    "dist",
-    "build",
-    "src/**/*.spec.ts",
-    "src/**/*.spec.tsx",
-    "src/**/*.test.ts",
-    "src/**/*.test.tsx",
-    "src/**/*.stories.tsx",
-    "src/**/*.stories.ts",
-    "src/**/*.stories.mdx"
-  ]
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:9d35c8c4eeaadaf0e6eb62620c5180b22912a5cf91db815eb90205d4a22eccf4
+size 407

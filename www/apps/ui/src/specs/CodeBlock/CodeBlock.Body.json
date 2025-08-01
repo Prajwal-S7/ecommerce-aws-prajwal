@@ -1,6 +1,3 @@
-{
-  "description": "This component is based on the `div` element and supports all of its props",
-  "methods": [],
-  "displayName": "CodeBlock.Body",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:1ae3e45fa1810c1d2f6d14434fec07a0f27d726ce103c18a60b444c7d7fe4f1f
+size 164

@@ -1,14 +1,3 @@
-{
-  "description": "This component adds a sorting menu to the data table, allowing users\nto sort the table's data.",
-  "methods": [],
-  "displayName": "DataTable.SortingMenu",
-  "props": {
-    "tooltip": {
-      "required": false,
-      "tsType": {
-        "name": "string"
-      },
-      "description": "The tooltip to show when hovering over the sorting menu."
-    }
-  }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d7248ff7d2661d6c1b63cd162b813f77b2b9278b6d411544d4f70e2d1e4bcb46
+size 375

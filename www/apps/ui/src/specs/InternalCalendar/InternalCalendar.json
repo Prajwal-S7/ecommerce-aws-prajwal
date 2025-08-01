@@ -1,6 +1,3 @@
-{
-  "description": "InternalCalendar is the internal implementation of the Calendar component.\nIt's not for public use, but only used for other components like DatePicker.",
-  "methods": [],
-  "displayName": "InternalCalendar",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:25d70a87bf5624a79e5d4de551c679d77c10d133be7dc5a968eb7f857486abc5
+size 244

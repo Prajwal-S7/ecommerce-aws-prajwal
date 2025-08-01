@@ -1,13 +1,3 @@
-{
-  "$schema": "https://json.schemastore.org/tsconfig",
-  "display": "Next.js",
-  "extends": "./base.json",
-  "compilerOptions": {
-    "plugins": [
-      {
-        "name": "next"
-      }
-    ],
-    "jsx": "react-jsx"
-  }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:cc3edc78ff90761c7d1a4876e76dae2bc864b6aa23685ac0ee6f6e2f4744974a
+size 222

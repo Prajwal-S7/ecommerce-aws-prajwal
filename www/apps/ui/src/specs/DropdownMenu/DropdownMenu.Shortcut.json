@@ -1,6 +1,3 @@
-{
-  "description": "This component is based on the `span` element and supports all of its props",
-  "methods": [],
-  "displayName": "DropdownMenu.Shortcut",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:67a6ee0e7f1c3cf926dadfb133f83fbec51b62c088fac7d84454cfc24dd7100b
+size 172

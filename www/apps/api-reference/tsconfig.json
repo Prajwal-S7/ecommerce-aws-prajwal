@@ -1,27 +1,3 @@
-{
-  "extends": "tsconfig/nextjs.json",
-  "compilerOptions": {
-    "paths": {
-      "@/*": [
-        "./*"
-      ]
-    },
-    "typeRoots": [
-      "../../node_modules/@types",
-      "./node_modules/@types",
-      "./types"
-    ],
-    "jsx": "preserve",
-  },
-  "include": [
-    "next-env.d.ts",
-    "**/*.tsx",
-    "**/*.ts",
-    "**/*.js",
-    ".next/types/**/*.ts",
-    "**/*.mjs"
-  ],
-  "exclude": [
-    "specs"
-  ]
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:1025ec64332aea39daddc10d14d869d67b3edfbc52d12d23f7c1099ba5e0d7cf
+size 419

@@ -1,15 +1,3 @@
-{
-  "description": "",
-  "methods": [],
-  "displayName": "DatePickerClearButton",
-  "props": {
-    "type": {
-      "defaultValue": {
-        "value": "\"button\"",
-        "computed": false
-      },
-      "description": "",
-      "required": false
-    }
-  }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:3a6857a02b9a7714b78f35a70883ff6e7b2987bc99df0bbf5a502397a1ab2c47
+size 259

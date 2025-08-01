@@ -1,6 +1,3 @@
-{
-  "description": "This component is based on the `div` element and supports all of its props",
-  "methods": [],
-  "displayName": "CodeBlock.Header.Meta",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:78302bfd2731c50971a17ab10dc38c344f57b7373de3f40a213b69392c85c644
+size 171

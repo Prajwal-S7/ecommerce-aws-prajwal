@@ -1,18 +1,3 @@
-{
-  "description": "",
-  "methods": [],
-  "displayName": "DataTableTableSkeleton",
-  "props": {
-    "pageSize": {
-      "required": false,
-      "tsType": {
-        "name": "number"
-      },
-      "description": "",
-      "defaultValue": {
-        "value": "10",
-        "computed": false
-      }
-    }
-  }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:950c82284609a438bac09e9bb456bc92a29bb21faf1f13b8217102435d767632
+size 308

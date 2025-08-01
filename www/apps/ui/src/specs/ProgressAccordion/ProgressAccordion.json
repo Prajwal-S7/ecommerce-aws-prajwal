@@ -1,6 +1,3 @@
-{
-  "description": "This component is based on the [Radix UI Accordion](https://radix-ui.com/primitives/docs/components/accordion) primitves.",
-  "methods": [],
-  "displayName": "ProgressAccordion",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:0b2d9a037a2355556cbd29d699aa65790cb60271d480c94861d40b82337af45e
+size 214

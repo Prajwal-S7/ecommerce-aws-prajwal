@@ -1,6 +1,3 @@
-{
-  "description": "The trigger that toggles the select.\nIt's based on [Radix UI Select Trigger](https://www.radix-ui.com/primitives/docs/components/select#trigger).",
-  "methods": [],
-  "displayName": "Select.Trigger",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:dd080c9185098e4e2e6bb50a9d0ee5789cee9b856798bc07062aaa206aece874
+size 236

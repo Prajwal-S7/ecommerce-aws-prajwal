@@ -1,7 +1,3 @@
-{
-  "extends": "../../tsconfig",
-  "compilerOptions": {
-    "rootDir": "lib",
-  },
-  "include": ["lib"]
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d829eb1331c9ce041d9d8fd62d9c031534a90197c3e8b6f4187a707569be4144
+size 105

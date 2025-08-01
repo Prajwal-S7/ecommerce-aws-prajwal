@@ -1,6 +1,3 @@
-{
-  "description": "This component is based on the [Radix UI Dropdown Menu Label](https://www.radix-ui.com/primitives/docs/components/dropdown-menu#label) primitive.",
-  "methods": [],
-  "displayName": "DropdownMenu.Label",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d3a693b01b9799797efa4a5f024ef1c94236e262d5da7b6924c8c900a42593ab
+size 239

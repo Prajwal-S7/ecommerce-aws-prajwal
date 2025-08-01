@@ -1,6 +1,3 @@
-{
-  "description": "This component adds an accessible title to the drawer.\nIt accepts props from the [Radix UI Dialog Title](https://www.radix-ui.com/primitives/docs/components/dialog#title) component.",
-  "methods": [],
-  "displayName": "Drawer.Title",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:9d69466e6145fa7da8124dd7d57bc2c2e6bb3a44e8eace96a20e429cbbbf63dd
+size 270

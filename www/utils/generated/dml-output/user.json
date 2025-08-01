@@ -1,24 +1,3 @@
-{
-	"User": {
-		"filePath": "packages/modules/user/src/models/user.ts",
-		"properties": {
-			"id": "The ID of the user.",
-			"first_name": "The first name of the user.",
-			"last_name": "The last name of the user.",
-			"email": "The email of the user.",
-			"avatar_url": "The image URL of the user's avatar.",
-			"metadata": "Holds custom data in key-value pairs."
-		}
-	},
-	"Invite": {
-		"filePath": "packages/modules/user/src/models/invite.ts",
-		"properties": {
-			"id": "The ID of the invite.",
-			"email": "The email of the invited user.",
-			"accepted": "Whether the invite is accepted.",
-			"token": "The token of the invite.",
-			"expires_at": "When the invite expires.",
-			"metadata": "Holds custom data in key-value pairs."
-		}
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:7a0d13d1155f334b3b948a410ed02930e903059060babf417e014f5c291e8fb5
+size 741

@@ -1,30 +1,3 @@
-{
-  "$schema": "https://turbo.build/schema.json",
-  "pipeline": {
-    "build": {
-      "dependsOn": [
-        "^build"
-      ],
-      "outputs": [
-        "dist/**"
-      ]
-    },
-    "lint": { },
-    "watch": { },
-    "generate:references": {
-      "dependsOn": [
-        "^build"
-      ]
-    },
-    "generate:oas": {
-      "dependsOn": [
-        "^build"
-      ]
-    },
-    "generate:dml": {
-      "dependsOn": [
-        "^build"
-      ]
-    }
-  }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:f043d7670f029a241be5511bf7dacdc8030ccf182c613373dc1f1f3007518aa9
+size 451

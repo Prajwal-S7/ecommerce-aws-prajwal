@@ -1,24 +1,3 @@
-{
-  "description": "",
-  "methods": [],
-  "displayName": "DataTable.SortingIcon",
-  "props": {
-    "direction": {
-      "required": true,
-      "tsType": {
-        "name": "union",
-        "raw": "DataTableSortDirection | false",
-        "elements": [
-          {
-            "name": "DataTableSortDirection"
-          },
-          {
-            "name": "literal",
-            "value": "false"
-          }
-        ]
-      },
-      "description": ""
-    }
-  }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:4a5e9eb30c82e128df3509bdfc8e9a57306ddafa88b148f75633b6f887fa9930
+size 460

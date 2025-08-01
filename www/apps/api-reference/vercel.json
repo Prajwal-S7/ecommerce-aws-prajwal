@@ -1,11 +1,3 @@
-{
-  "crons": [{
-    "path": "/api/algolia",
-    "schedule": "0 0 * * 4"
-  }],
-  "framework": "nextjs",
-  "installCommand": "yarn install",
-  "buildCommand": "turbo run build",
-  "outputDirectory": ".next",
-  "ignoreCommand": "bash ../../ignore-build-script.sh"
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:cd078ba415ae09ed18fbbbbf680bc5cd58666d9ba7d21744a2b0403364132e8e
+size 263

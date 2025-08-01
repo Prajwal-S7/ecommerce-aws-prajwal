@@ -1,13 +1,3 @@
-{
-  "framework": "nextjs",
-  "installCommand": "yarn install",
-  "buildCommand": "turbo run build",
-  "outputDirectory": ".next",
-  "ignoreCommand": "bash ../../ignore-build-script.sh",
-  "redirects": [
-    {
-      "source": "/ui/hooks/use-toast",
-      "destination": "/upgrade-guides/medusa-ui/3-0-0"
-    }
-  ]
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:70264df555c406b746c2aeafc3c80fbb42704622721f914eb15da7b6b9a67fea
+size 314

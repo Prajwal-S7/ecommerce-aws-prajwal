@@ -1,12 +1,3 @@
-{
-	"SalesChannel": {
-		"filePath": "packages/modules/sales-channel/src/models/sales-channel.ts",
-		"properties": {
-			"id": "The ID of the sales channel.",
-			"name": "The name of the sales channel",
-			"description": "The description of the sales channel",
-			"is_disabled": "Whether the sales channel is disabled.",
-			"metadata": "Holds custom data in key-value pairs."
-		}
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:b224618c6690b574d6806dc404ad68b17f795833c210394edd9d219edc817c0e
+size 381

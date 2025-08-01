@@ -1,6 +1,3 @@
-{
-  "description": "This component is based on the [Radix UI Radio Group](https://www.radix-ui.com/primitives/docs/components/radio-group) primitives.",
-  "methods": [],
-  "displayName": "RadioGroup",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:f1318891ae8f091d3a12e2be42a7f1daaffdb04a5e451cd1279aefc1a8f570e7
+size 216

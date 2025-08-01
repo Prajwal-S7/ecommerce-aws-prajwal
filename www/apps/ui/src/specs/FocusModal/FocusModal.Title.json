@@ -1,6 +1,3 @@
-{
-  "description": "This component adds an accessible title to the modal.\nIt accepts props from the [Radix UI Dialog Title](https://www.radix-ui.com/primitives/docs/components/dialog#title) component.",
-  "methods": [],
-  "displayName": "FocusModal.Title",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:abd015f3c4f87ec73d5534f5f35bf4552606b74507c557f30f4ea90c7c7308b4
+size 273

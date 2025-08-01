@@ -1,6 +1,3 @@
-{
-  "description": "This component is used to wrap the footer content of the drawer.\nThis component is based on the `div` element and supports all of its props.",
-  "methods": [],
-  "displayName": "Drawer.Footer",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:ffcfc2b8e967c75ab6793405c5673d7a482ec998707b1487d69e75c97d455f8e
+size 230

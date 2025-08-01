@@ -1,27 +1,3 @@
-{
-  "name": "@medusajs/admin-shared",
-  "description": "Shared code for Medusa admin packages.",
-  "version": "2.8.7",
-  "author": "Kasper Kristensen <kasper@medusajs.com>",
-  "types": "dist/index.d.ts",
-  "main": "dist/index.js",
-  "module": "dist/index.mjs",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/medusajs/medusa",
-    "directory": "packages/admin/admin-shared"
-  },
-  "files": [
-    "dist",
-    "package.json"
-  ],
-  "scripts": {
-    "build": "tsup"
-  },
-  "devDependencies": {
-    "@types/react": "^18.3.2",
-    "tsup": "^8.0.2",
-    "typescript": "^5.3.3"
-  },
-  "packageManager": "yarn@3.2.1"
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:1e0b90a87b85f979bf4ce7d6ee002b1250ef87da33dc30aec0ec4db1dccc398a
+size 631

@@ -1,31 +1,3 @@
-{
-  "description": "This component is based on the [Radix UI Dropdown Menu Content](https://www.radix-ui.com/primitives/docs/components/dropdown-menu#content) primitive.",
-  "methods": [],
-  "displayName": "DropdownMenu.Content",
-  "props": {
-    "sideOffset": {
-      "defaultValue": {
-        "value": "8",
-        "computed": false
-      },
-      "description": "",
-      "required": false
-    },
-    "collisionPadding": {
-      "defaultValue": {
-        "value": "8",
-        "computed": false
-      },
-      "description": "",
-      "required": false
-    },
-    "align": {
-      "defaultValue": {
-        "value": "\"center\"",
-        "computed": false
-      },
-      "description": "",
-      "required": false
-    }
-  }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:bfeb85d897e5efe0f909dd81a538b6a97cdda0db30522f3574a7f1bc0985fd9b
+size 728

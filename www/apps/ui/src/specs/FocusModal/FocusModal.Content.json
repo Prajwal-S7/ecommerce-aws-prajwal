@@ -1,6 +1,3 @@
-{
-  "description": "This component wraps the content of the modal.\nIt accepts props from the [Radix UI Dialog Content](https://www.radix-ui.com/primitives/docs/components/dialog#content) component.",
-  "methods": [],
-  "displayName": "FocusModal.Content",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:5d758f88cd71b29b76f291fb52ef31cd9cf65552800af410ffb949f45f682f05
+size 272

@@ -1,6 +1,3 @@
-{
-  "description": "This component is based on the [Radix UI Dropdown Menu Trigger](https://www.radix-ui.com/primitives/docs/components/dropdown-menu#trigger) primitive.",
-  "methods": [],
-  "displayName": "DropdownMenu.Trigger",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:061ad2aa01fa7b071975397a5bc16a2932a5c4ab4beaddaeafaa2ab5c676b6cd
+size 245

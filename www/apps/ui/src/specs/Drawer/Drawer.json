@@ -1,6 +1,3 @@
-{
-  "description": "This component is based on the [Radix UI Dialog](https://www.radix-ui.com/primitives/docs/components/dialog) primitives.",
-  "methods": [],
-  "displayName": "Drawer",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:e02a73ba4694e258193e48e7c8713bde7ffd464f45b8c99219bc075f86276a28
+size 202

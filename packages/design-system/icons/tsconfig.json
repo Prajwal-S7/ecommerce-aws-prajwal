@@ -1,31 +1,3 @@
-{
-  "compilerOptions": {
-    "forceConsistentCasingInFileNames": true,
-    "composite": false,
-    "declaration": true,
-    "declarationMap": true,
-    "inlineSources": false,
-    "isolatedModules": true,
-    "moduleResolution": "node",
-    "noUnusedLocals": false,
-    "noUnusedParameters": false,
-    "preserveWatchOutput": true,
-    "skipLibCheck": true,
-    "strict": true,
-    "checkJs": false,
-    "jsx": "react",
-    "lib": ["ES2015", "DOM"],
-    "module": "ESNext",
-    "target": "es6",
-    "resolveJsonModule": true,
-    "outDir": "dist",
-    "esModuleInterop": true,
-    "baseUrl": "src",
-    "declarationDir": "dist",
-    "paths": {
-      "@medusajs/icon": ["src/index.ts"]
-    }
-  },
-  "include": ["src"],
-  "exclude": ["dist", "build", "node_modules", "./src/**/*.spec.tsx"]
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:a690bdf2c78fc4582555d2c7b06a297e1c564f7ee39f92a3d00acba418bcb560
+size 790

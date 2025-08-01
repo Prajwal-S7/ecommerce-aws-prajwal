@@ -1,6 +1,3 @@
-{
-  "description": "This component adds accessible description to the modal.\nIt accepts props from the [Radix UI Dialog Description](https://www.radix-ui.com/primitives/docs/components/dialog#description) component.",
-  "methods": [],
-  "displayName": "FocusModal.Description",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:3d9e920bfdcd87d55ea8317edeb6c163aedc5e34d58f3ee8269b5fceed649b6f
+size 294

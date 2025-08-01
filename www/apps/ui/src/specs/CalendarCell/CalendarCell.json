@@ -1,21 +1,3 @@
-{
-  "description": "",
-  "methods": [],
-  "displayName": "CalendarCell",
-  "props": {
-    "date": {
-      "required": true,
-      "tsType": {
-        "name": "CalendarDate"
-      },
-      "description": ""
-    },
-    "state": {
-      "required": true,
-      "tsType": {
-        "name": "CalendarState"
-      },
-      "description": ""
-    }
-  }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:f88528499ef3ed5a37f23182370db76e42e7c7cfcd1cd154ad380b17d98c1134
+size 346

@@ -1,6 +1,3 @@
-{
-  "description": "Displays the selected value, or a placeholder if no value is selected.\nIt's based on [Radix UI Select Value](https://www.radix-ui.com/primitives/docs/components/select#value).",
-  "methods": [],
-  "displayName": "Select.Value",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:41d1c3686c4d8efaad5a0223e9e1e9ad0e51a605a7da2d1570851f98ba1d4b28
+size 264

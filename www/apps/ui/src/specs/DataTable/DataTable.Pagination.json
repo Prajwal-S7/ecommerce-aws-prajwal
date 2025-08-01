@@ -1,15 +1,3 @@
-{
-  "description": "This component adds a pagination component and functionality to the data table.",
-  "methods": [],
-  "displayName": "DataTable.Pagination",
-  "props": {
-    "translations": {
-      "required": false,
-      "tsType": {
-        "name": "ReactComponentProps[\"translations\"]",
-        "raw": "React.ComponentProps<typeof Table.Pagination>[\"translations\"]"
-      },
-      "description": "The translations for strings in the pagination component."
-    }
-  }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:e88c508648ee43c07b48dbc8bc74534f65a2e7fb8bdf8ea1f07f1ab0e969d330
+size 477

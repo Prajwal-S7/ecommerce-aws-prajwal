@@ -1,6 +1,3 @@
-{
-  "description": "This component is used to wrap the footer content of the modal.\nThis component is based on the `div` element and supports all of its props",
-  "methods": [],
-  "displayName": "FocusModal.Footer",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:09ed9782d26b9ada3829b595900601577a1806e69041915eb188c7204a567eb0
+size 232

@@ -1,6 +1,3 @@
-{
-  "description": "This component is used to wrap the header content of the modal.\nThis component is based on the `div` element and supports all of its props",
-  "methods": [],
-  "displayName": "FocusModal.Header",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:84c300aa308dc4e8722d90189b510798f4b617682208f48ffdf9ea339c72ea68
+size 232

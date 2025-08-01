@@ -1,6 +1,3 @@
-{
-  "description": "This component is used to wrap the body content of the modal.\nThis component is based on the `div` element and supports all of its props",
-  "methods": [],
-  "displayName": "FocusModal.Body",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:74ea7875cdcda5e1941f2604a67dbf9ec8794959bdf61d766934ec1c4feece3a
+size 228

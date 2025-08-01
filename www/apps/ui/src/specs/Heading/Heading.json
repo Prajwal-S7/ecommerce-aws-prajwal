@@ -1,36 +1,3 @@
-{
-  "description": "This component is based on the heading element (`h1`, `h2`, etc...) depeneding on the specified level\nand supports all of its props",
-  "methods": [],
-  "displayName": "Heading",
-  "props": {
-    "level": {
-      "defaultValue": {
-        "value": "\"h1\"",
-        "computed": false
-      },
-      "description": "The heading level which specifies which heading element is used.",
-      "tsType": {
-        "name": "union",
-        "raw": "\"h1\" \\| \"h2\" \\| \"h3\"",
-        "elements": [
-          {
-            "name": "literal",
-            "value": "\"h1\""
-          },
-          {
-            "name": "literal",
-            "value": "\"h2\""
-          },
-          {
-            "name": "literal",
-            "value": "\"h3\""
-          }
-        ]
-      },
-      "required": false
-    }
-  },
-  "composes": [
-    "VariantProps"
-  ]
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:e3a9b56ddd3829ae93497e4656080376ef29fb4f826397c076c759dba1de8c13
+size 866

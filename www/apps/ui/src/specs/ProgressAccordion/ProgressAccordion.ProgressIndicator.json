@@ -1,29 +1,3 @@
-{
-  "description": "",
-  "methods": [],
-  "displayName": "ProgressAccordion.ProgressIndicator",
-  "props": {
-    "status": {
-      "required": true,
-      "tsType": {
-        "name": "union",
-        "raw": "\"not-started\" \\| \"in-progress\" \\| \"completed\"",
-        "elements": [
-          {
-            "name": "literal",
-            "value": "\"not-started\""
-          },
-          {
-            "name": "literal",
-            "value": "\"in-progress\""
-          },
-          {
-            "name": "literal",
-            "value": "\"completed\""
-          }
-        ]
-      },
-      "description": "The current status."
-    }
-  }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d91ccc848c037e2c497354cf61eeb76ad0d085b54c6aa12ac48e81dc07d79376
+size 641

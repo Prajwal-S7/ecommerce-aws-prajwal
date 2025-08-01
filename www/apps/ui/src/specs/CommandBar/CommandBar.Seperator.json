@@ -1,6 +1,3 @@
-{
-  "description": "The seperator component of the command bar. This component is used to display a seperator between commands.",
-  "methods": [],
-  "displayName": "CommandBar.Seperator",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:4860636150d8cdccbdd1be66164eb55b24a4a93c55436560bc449a8c797ec01a
+size 203

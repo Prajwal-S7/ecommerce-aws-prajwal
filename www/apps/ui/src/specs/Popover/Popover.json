@@ -1,6 +1,3 @@
-{
-  "description": "This component is based on the [Radix UI Popover](https://www.radix-ui.com/primitives/docs/components/popover) primitves.",
-  "methods": [],
-  "displayName": "Popover",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:f571ae090dc51497c2da74381c07165730fde4b5c5acf02123c31623514a5961
+size 204

@@ -1,36 +1,3 @@
-{
-  "description": "",
-  "methods": [],
-  "displayName": "TooltipProvider",
-  "props": {
-    "delayDuration": {
-      "defaultValue": {
-        "value": "100",
-        "computed": false
-      },
-      "description": "The duration from when the pointer enters the trigger until the tooltip gets opened.",
-      "tsType": {
-        "name": "number"
-      },
-      "required": false
-    },
-    "skipDelayDuration": {
-      "defaultValue": {
-        "value": "300",
-        "computed": false
-      },
-      "description": "How much time a user has to enter another trigger without incurring a delay again.",
-      "tsType": {
-        "name": "number"
-      },
-      "required": false
-    },
-    "disableHoverableContent": {
-      "description": "When `true`, trying to hover the content will result in the tooltip closing as the pointer leaves the trigger.",
-      "required": false,
-      "tsType": {
-        "name": "boolean"
-      }
-    }
-  }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:9dc3369e2cfbce8b85b23ac3d0c3b0a71adc8f2279da4251589b98fa2af2def6
+size 943

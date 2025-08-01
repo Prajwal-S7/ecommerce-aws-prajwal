@@ -1,32 +1,3 @@
-{
-  "description": "",
-  "methods": [],
-  "displayName": "Hint",
-  "props": {
-    "variant": {
-      "defaultValue": {
-        "value": "\"info\"",
-        "computed": false
-      },
-      "description": "The hint's style.",
-      "tsType": {
-        "name": "union",
-        "raw": "\"error\" \\| \"info\"",
-        "elements": [
-          {
-            "name": "literal",
-            "value": "\"error\""
-          },
-          {
-            "name": "literal",
-            "value": "\"info\""
-          }
-        ]
-      },
-      "required": false
-    }
-  },
-  "composes": [
-    "VariantProps"
-  ]
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:1773f159edff15d61074a98bc9623cf8afba0413cdd5545b632c6364791e188a
+size 601

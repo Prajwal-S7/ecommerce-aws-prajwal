@@ -1,6 +1,3 @@
-{
-  "description": "Used to label a group of items.\nIt's based on [Radix UI Select Label](https://www.radix-ui.com/primitives/docs/components/select#label).",
-  "methods": [],
-  "displayName": "Select.Label",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:3920cbb4ae69420d827c7c849a50899ffdcecbccd6da3304430296f1dcbca8da
+size 225

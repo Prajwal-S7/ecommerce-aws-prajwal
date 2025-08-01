@@ -1,32 +1,3 @@
-{
-  "description": "",
-  "methods": [],
-  "displayName": "ProgressTabs.ProgressIndicator",
-  "props": {
-    "status": {
-      "required": false,
-      "tsType": {
-        "name": "union",
-        "raw": "\"not-started\" \\| \"in-progress\" \\| \"completed\"",
-        "elements": [
-          {
-            "name": "literal",
-            "value": "\"not-started\""
-          },
-          {
-            "name": "literal",
-            "value": "\"in-progress\""
-          },
-          {
-            "name": "literal",
-            "value": "\"completed\""
-          }
-        ]
-      },
-      "description": "The current status."
-    }
-  },
-  "composes": [
-    "Omit"
-  ]
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:45dc703f5b23848c9218b52987402505b3b857f418c9b92ce1b30a496e630702
+size 669

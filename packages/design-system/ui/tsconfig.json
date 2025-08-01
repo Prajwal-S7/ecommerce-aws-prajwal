@@ -1,31 +1,3 @@
-{
-  "compilerOptions": {
-    "target": "ES2018",
-    "lib": ["DOM", "ESNext", "DOM.Iterable"],
-    "jsx": "react",
-    "module": "ES2020",
-    "moduleResolution": "Node",
-    "sourceMap": true,
-    "inlineSources": true,
-    "declarationMap": true,
-    "declaration": true,
-    "outDir": "./dist",
-    "importHelpers": true,
-    "esModuleInterop": true,
-    "forceConsistentCasingInFileNames": true,
-    "strict": true,
-    "alwaysStrict": true,
-    "skipLibCheck": true,
-    "paths": {
-      "@medusajs/ui": ["./src/index.tsx"],
-      "@/components/*": ["./src/components/*"],
-      "@/providers/*": ["./src/providers/*"],
-      "@/hooks/*": ["./src/hooks/*"],
-      "@/utils/*": ["./src/utils/*"],
-      "@/types": ["./src/types"],
-      "@/blocks/*": ["./src/blocks/*"]
-    }
-  },
-  "include": ["src", ".eslintrc.js"],
-  "exclude": ["storybook-static", "node_modules", "dist", "build"]
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:00d0a5c66506ab17f683c2397ffa270fbf32c68b574b8d817179914145157d07
+size 891

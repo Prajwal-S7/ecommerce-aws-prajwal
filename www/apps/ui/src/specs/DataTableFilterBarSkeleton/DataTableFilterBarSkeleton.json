@@ -1,14 +1,3 @@
-{
-  "description": "",
-  "methods": [],
-  "displayName": "DataTableFilterBarSkeleton",
-  "props": {
-    "filterCount": {
-      "required": true,
-      "tsType": {
-        "name": "number"
-      },
-      "description": ""
-    }
-  }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:93f2f501e0f05855c57fd362ea2f3ac54e8be648d46b4050b3fdf19415c80ff1
+size 232

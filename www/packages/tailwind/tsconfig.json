@@ -1,4 +1,3 @@
-{
-  "extends": "tsconfig/base.json",
-  "include": ["*.mjs", "*.js"]
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:3c47dbef014e99e576c13758a6bc3f6fc3bdc8b221afb8c6b77af1540b6517e4
+size 70

@@ -1,26 +1,3 @@
-{
-  "description": "",
-  "methods": [],
-  "displayName": "I18nProvider",
-  "composes": [
-    "Props"
-  ],
-  "props": {
-    "children": {
-      "description": "Contents that should have the locale applied.",
-      "required": true,
-      "tsType": {
-        "name": "ReactNode",
-        "elements": [],
-        "raw": "ReactNode"
-      }
-    },
-    "locale": {
-      "description": "The locale to apply to the children.",
-      "required": false,
-      "tsType": {
-        "name": "string"
-      }
-    }
-  }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:6fd215ff8057c8efeba7dcc09318a4006c6b5ca7e92dd37e848db692d66d66d6
+size 508

@@ -1,6 +1,3 @@
-{
-  "description": "This component is based on the `div` element and supports all of its props",
-  "methods": [],
-  "displayName": "Prompt.Header",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:ffe62f958eeb65d0a7897d9ed6beaf2f9b539f2ff61096029b4421567b4af6bb
+size 163

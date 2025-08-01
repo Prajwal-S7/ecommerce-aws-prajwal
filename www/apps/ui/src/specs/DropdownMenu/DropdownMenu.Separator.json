@@ -1,6 +1,3 @@
-{
-  "description": "This component is based on the [Radix UI Dropdown Menu Separator](https://www.radix-ui.com/primitives/docs/components/dropdown-menu#separator) primitive.",
-  "methods": [],
-  "displayName": "DropdownMenu.Separator",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:5fe0f870cc1926db5ce0eb4f9f2a5c864d25922f6096c7f7635e087e5267c35b
+size 251

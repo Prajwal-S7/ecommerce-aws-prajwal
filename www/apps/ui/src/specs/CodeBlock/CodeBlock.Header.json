@@ -1,18 +1,3 @@
-{
-  "description": "This component is based on the `div` element and supports all of its props",
-  "methods": [],
-  "displayName": "CodeBlock.Header",
-  "props": {
-    "hideLabels": {
-      "required": false,
-      "tsType": {
-        "name": "boolean"
-      },
-      "description": "Whether to hide the code snippets' labels.",
-      "defaultValue": {
-        "value": "false",
-        "computed": false
-      }
-    }
-  }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:bef9277354240829c0a54b086dabeab6f315f4a5494039d0fe04f76a11ef9de0
+size 424

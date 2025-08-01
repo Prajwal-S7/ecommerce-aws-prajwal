@@ -1,6 +1,3 @@
-{
-  "description": "This component is based on the [Radix UI Dropdown Menu Group](https://www.radix-ui.com/primitives/docs/components/dropdown-menu#group) primitive.",
-  "methods": [],
-  "displayName": "DropdownMenu.Group",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:43098e1e7d8a154167856167dab2ce695d58fe42d062520fd1db980d6899463d
+size 239

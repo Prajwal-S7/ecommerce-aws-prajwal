@@ -1,8 +1,3 @@
-{
-  "extends": "./tsconfig.json",
-  "compilerOptions": {
-    "noImplicitAny": false,
-    "composite": true
-  },
-  "exclude": ["**/*.spec.ts", "**/*.spec.tsx"]
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:eccefda187f920581e1dd5e7623401146ca1daff3152ee152d96379ee539c594
+size 161

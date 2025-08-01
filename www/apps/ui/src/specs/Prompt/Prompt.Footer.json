@@ -1,6 +1,3 @@
-{
-  "description": "This component is based on the `div` element and supports all of its props",
-  "methods": [],
-  "displayName": "Prompt.Footer",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:9f2db03d6d27e2803e4b6c34f993e6f8754c97ec78ba9ce265593256122d9479
+size 163

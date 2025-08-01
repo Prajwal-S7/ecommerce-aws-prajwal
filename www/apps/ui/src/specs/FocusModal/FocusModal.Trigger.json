@@ -1,6 +1,3 @@
-{
-  "description": "This component is used to create the trigger button that opens the modal.\nIt accepts props from the [Radix UI Dialog Trigger](https://www.radix-ui.com/primitives/docs/components/dialog#trigger) component.",
-  "methods": [],
-  "displayName": "FocusModal.Trigger",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:3bf59aa819b3679a813d8f83b4850161a09d59860e7e7ff4ab728ffbdc2a1966
+size 299

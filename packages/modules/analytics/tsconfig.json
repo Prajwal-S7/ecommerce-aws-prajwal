@@ -1,9 +1,3 @@
-{
-  "extends": "../../../_tsconfig.base.json",
-  "compilerOptions": {
-    "paths": {
-      "@services": ["./src/services"],
-      "@types": ["./src/types"]
-    }
-  }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:08ed3b294081e2e0d812680fe0a4bf40411fd4e8da918eb4150cb8cce656739b
+size 168

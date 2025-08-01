@@ -1,6 +1,3 @@
-{
-  "description": "This component is based on the [Radix UI Dropdown Menu CheckboxItem](https://www.radix-ui.com/primitives/docs/components/dropdown-menu#checkboxitem) primitive.",
-  "methods": [],
-  "displayName": "DropdownMenu.CheckboxItem",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d58cc39671efedc2b5369a2f2fdc7b37fb7568841b66fa64599e9a92af95274f
+size 260

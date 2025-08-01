@@ -1,32 +1,3 @@
-{
-  "description": "",
-  "methods": [],
-  "displayName": "DatePickerField",
-  "props": {
-    "size": {
-      "required": false,
-      "tsType": {
-        "name": "union",
-        "raw": "\"base\" | \"small\"",
-        "elements": [
-          {
-            "name": "literal",
-            "value": "\"base\""
-          },
-          {
-            "name": "literal",
-            "value": "\"small\""
-          }
-        ]
-      },
-      "description": "",
-      "defaultValue": {
-        "value": "\"base\"",
-        "computed": false
-      }
-    }
-  },
-  "composes": [
-    "AriaDatePickerProps"
-  ]
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:6b44f039b48178a9860a997679ac5cbb95c4d52cafc35d78311fad07f6ea34a1
+size 597

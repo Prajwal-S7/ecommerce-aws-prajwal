@@ -1,6 +1,3 @@
-{
-  "description": "This component is used to create the close button for the drawer.\nIt accepts props from the [Radix UI Dialog Close](https://www.radix-ui.com/primitives/docs/components/dialog#close) component.",
-  "methods": [],
-  "displayName": "Drawer.Close",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:ec702fe764e90ea67de31bf8e48385ef4fd4e0c9392cd50c6762eccffde16b5a
+size 281

@@ -1,28 +1,3 @@
-{
-  "description": "",
-  "methods": [],
-  "displayName": "DataTableContextProvider",
-  "props": {
-    "instance": {
-      "required": true,
-      "tsType": {
-        "name": "UseDataTableReturn",
-        "elements": [
-          {
-            "name": "TData"
-          }
-        ],
-        "raw": "UseDataTableReturn<TData>"
-      },
-      "description": ""
-    },
-    "children": {
-      "required": true,
-      "tsType": {
-        "name": "ReactReactNode",
-        "raw": "React.ReactNode"
-      },
-      "description": ""
-    }
-  }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d5eae1e233e4fdcc06b482c8bae6263576b7ce7887090a5706fb646580bf7eb2
+size 535

@@ -1,6 +1,3 @@
-{
-  "description": "This component is based on the [Radix UI Dropdown Menu Sub](https://www.radix-ui.com/primitives/docs/components/dropdown-menu#sub) primitive.",
-  "methods": [],
-  "displayName": "DropdownMenu.SubMenu",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:2ae5a7ccc400b0a587b7195268a622b49778bdd2543e3c0c90fa7685f2127edf
+size 237

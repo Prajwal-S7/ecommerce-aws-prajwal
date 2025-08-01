@@ -1,6 +1,3 @@
-{
-  "description": "This component is based on the [Radix UI Dropdown Menu RadioItem](https://www.radix-ui.com/primitives/docs/components/dropdown-menu#radioitem) primitive.",
-  "methods": [],
-  "displayName": "DropdownMenu.RadioItem",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d595e80a256366b87196a0f550a4844cacd55b6032aa42b2b2abd1552a4ca662
+size 251

@@ -1,8 +1,3 @@
-{
-  "extends": ["tsconfig/base.json"],
-  "compilerOptions": {
-    "rootDir": "."
-  },
-  "include": ["**/*.ts", "**/*.js", "**/*.tsx", "**/*.jsx", "**/*.mjs"],
-  "exclude": ["**/node_modules/**", "**/dist/**", "**/build/**"]
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:fdcfe7a32afdda42e557caa15eadd2036c2c1577daf9f51368806c8d14a583d1
+size 225

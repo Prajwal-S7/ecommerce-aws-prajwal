@@ -1,6 +1,3 @@
-{
-  "description": "This component is based on the `code` element and supports all of its props",
-  "methods": [],
-  "displayName": "Code",
-  "props": {}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:865228460f9e6dd0cef0a38692da64cb0b7ca7b66b691aea58c58cf60beea01b
+size 155

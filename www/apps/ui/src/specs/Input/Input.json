@@ -1,33 +1,3 @@
-{
-  "description": "This component is based on the `input` element and supports all of its props",
-  "methods": [],
-  "displayName": "Input",
-  "props": {
-    "size": {
-      "defaultValue": {
-        "value": "\"base\"",
-        "computed": false
-      },
-      "description": "The input's size.",
-      "tsType": {
-        "name": "union",
-        "raw": "\"small\" \\| \"base\"",
-        "elements": [
-          {
-            "name": "literal",
-            "value": "\"small\""
-          },
-          {
-            "name": "literal",
-            "value": "\"base\""
-          }
-        ]
-      },
-      "required": false
-    }
-  },
-  "composes": [
-    "VariantProps",
-    "Omit"
-  ]
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:9ff290dc3a892ef98aeafc37bf06d80a2a3da42bb0fa5ca5b4f492de53b02585
+size 687

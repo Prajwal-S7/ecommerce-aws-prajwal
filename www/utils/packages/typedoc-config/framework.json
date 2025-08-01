@@ -1,11 +1,3 @@
-{
-  "$schema": "http://json.schemastore.org/tsconfig",
-  "extends": [
-    "../../../../packages/core/framework/tsconfig.json"
-  ],
-  "include": ["../../../../packages/core/framework/src"],
-  "exclude": [
-    "../../../../packages/core/framework/dist", 
-    "../../../../packages/core/framework/node_modules"
-  ]
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:0f24f7077dc9b257e7eaa3431342b0796f1ece8b928220024e5142a4887e6412
+size 313

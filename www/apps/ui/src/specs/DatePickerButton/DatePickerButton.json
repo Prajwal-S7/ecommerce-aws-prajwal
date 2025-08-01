@@ -1,15 +1,3 @@
-{
-  "description": "",
-  "methods": [],
-  "displayName": "DatePickerButton",
-  "props": {
-    "size": {
-      "defaultValue": {
-        "value": "\"base\"",
-        "computed": false
-      },
-      "description": "",
-      "required": false
-    }
-  }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:a13fa913455c2932f22c788ff988c33d9d1fa30f59f4a812f5c0ba0b400dfb7a
+size 252
